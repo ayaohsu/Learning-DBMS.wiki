@@ -1,14 +1,15 @@
 ### The Relational Model
 - Definition: a database is a collection of one or more relations, which each relation is a table with rows and columns
 - Other Models: hierarchical model and network model
-- A relation consists of a relation schema and a relation instance. 
-  - Schema: column heads and domain
-  - Instance: a table is an instance of a relationship
+- A relation consists of a relation __schema__ and a relation __instance__. 
+  - Schema describes column heads of table and domain
+  - A table is an instance of a relationship
+- No two tuples (rows) are identical - each relation is defined to be a _set_ of unique tuples or rows.
 ```
 schema:
   Students(sid: string, name: string, login: string, age: integer, gpa: real)
 ```
-- Data Definition Language: Data Definition Language actually consists of the SQL commands that can be used to define the database schema. Example commands (Create, Drop, Alter, etc.)
+- __Data Definition Language__: Data Definition Language actually consists of the SQL commands that can be used to define the database schema. Example commands (Create, Drop, Alter, etc.)
 
 ```
   Create TABLE Students (sid CHAR(20),
@@ -17,9 +18,19 @@ schema:
                          age INTEGER,
                          gpa REAL)
 ```
-- Data Manipulation Language: The SQL commands that deals with the manipulation of data present in database belong to DML. This includes most of the SQL statements (SELECT, INSERT, DELETE, UPDATE).
+- __Data Manipulation Language__: The SQL commands that deals with the manipulation of data present in database belong to DML. This includes most of the SQL statements (SELECT, INSERT, DELETE, UPDATE).
 ```
   INSERT 
   INTO Students (sid, name, login, age, gpa) 
   VALUES (53688, 'Smith', 'smith@ece.cornell.edu', 18, 3.9)
 ```
+
+### Integrity Constraints
+A integrity constrain is a condition specified on a database schema and restricts the data that can be stored in an instance of the database. If a database instance satisfies all the ICs, it is a legal instance.
+- Key Constraints
+  - A minimal set of fields that uniquely identifies a tuple is called candidate key, or __key__
+  - __Key Constrains__:
+    - Two distinct tuples cannot have identical values in all the fields of a key
+    - No subset of the fields in a key is a unique identifier for a tuple
+  - __superkey__: a set of fields that contains a key. The set of all fields is always a superkey (every relation is guaranteed to have a key)
+  - __primary key__: A database designer can identify a primary key from all of the available candidate keys. 
