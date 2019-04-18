@@ -4,7 +4,7 @@
 - A relation consists of a relation __schema__ and a relation __instance__. 
   - Schema describes column heads of table and domain
   - A table is an instance of a relationship
-- No two tuples (rows) are identical - each relation is defined to be a _set_ of unique tuples or rows.
+- No two tuples (rows) are identical - each relation is defined to be a _set_ of unique tuples.
 ```
 schema:
   Students(sid: string, name: string, login: string, age: integer, gpa: real)
@@ -34,3 +34,12 @@ A integrity constrain is a condition specified on a database schema and restrict
     - No subset of the fields in a key is a unique identifier for a tuple
   - __superkey__: a set of fields that contains a key. The set of all fields is always a superkey (every relation is guaranteed to have a key)
   - __primary key__: A database designer can identify a primary key from all of the available candidate keys. 
+
+```
+  Create TABLE Students (sid CHAR(20),
+                         name CHAR(30), 
+                         login CHAR(20),
+                         age INTEGER,
+                         gpa REAL,
+                         PRIMARY KEY (sid))
+```
