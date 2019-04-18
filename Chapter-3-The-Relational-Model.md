@@ -43,3 +43,5 @@ A integrity constrain is a condition specified on a database schema and restrict
                          gpa REAL,
                          PRIMARY KEY (sid))
 ```
+
+- Foreign Key Constraints
