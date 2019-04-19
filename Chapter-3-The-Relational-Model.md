@@ -57,4 +57,18 @@ A integrity constrain is a condition specified on a database schema and restrict
 
 - Participation constraint
   - It specifies that each entity in the entity set must compulsorily participate in at least one relationship instance in that relationship set.
-  -  It is also called as mandatory participation.
+  - It is also called as mandatory participation.
+  - Example: In `DepartmentManager` table, since each department (entity) needs to have a manager (management relationship), the manager ssn is NOT NULL in the relation.
+  - If we have Department and Manage as two distinct tables, the participation constrains cannot be capture unless using table constraints or assertions, which is expensive.
+
+```
+CREATE TABLE DepartmentManager ( did         INTEGER,
+                                 dname       CHAR(20),
+                                 budget      REAL,
+                                 managerSSN  CHAR(11) NOT NULL,
+                                 since       DATE,
+                                 PRIMARY KEY (did),
+                                 FOREIGN KEY (managerSSN  ) REFERENCES Employees)
+```
+
+- Weak Entity Sets
