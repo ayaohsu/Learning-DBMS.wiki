@@ -45,3 +45,4 @@ A integrity constrain is a condition specified on a database schema and restrict
 ```
 
 - Foreign Key Constraints
+  - Foreign key: Set of fields in one relation that is used to refer to a primary key, to identify a tuple in another relation. 
