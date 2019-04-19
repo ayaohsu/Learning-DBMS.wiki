@@ -36,7 +36,7 @@ A integrity constrain is a condition specified on a database schema and restrict
   - __primary key__: A database designer can identify a primary key from all of the available candidate keys. 
 
 ```
-  Create TABLE Students (sid CHAR(20),
+  CREATE TABLE Students (sid CHAR(20),
                          name CHAR(30), 
                          login CHAR(20),
                          age INTEGER,
@@ -46,3 +46,11 @@ A integrity constrain is a condition specified on a database schema and restrict
 
 - Foreign Key Constraints
   - Foreign key: Set of fields in one relation that is used to refer to a primary key, to identify a tuple in another relation. 
+
+```
+  CEATE TABLE Enrolled (studentId CHAR(20),
+                        courseId CHAR(20),
+                        grade CHAR(10),
+                        PRIMARY KEY (studentId, courseId),
+                        FOREIGN KEY (studentId) REFERENCES Students)
+```
