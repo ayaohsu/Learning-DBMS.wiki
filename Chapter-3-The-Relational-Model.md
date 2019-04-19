@@ -54,3 +54,7 @@ A integrity constrain is a condition specified on a database schema and restrict
                         PRIMARY KEY (studentId, courseId),
                         FOREIGN KEY (studentId) REFERENCES Students)
 ```
+
+- Participation constraint
+  - It specifies that each entity in the entity set must compulsorily participate in at least one relationship instance in that relationship set.
+  -  It is also called as mandatory participation.
