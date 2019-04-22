@@ -81,3 +81,13 @@ CREATE VIEW A-Students (name, sid, course)
        FROM Students, S, Entrolled E
        WHERE S.sid = E.studid AND E.grade = "A"
 ```
+
+### Destroying and Altering Relations
+- Destroy the relation `Students`. The schema information and the tuples are deleted.
+```
+DROP TABLE Students
+```
+- The schema is altered by adding a new field; every tuple in the current instance is extended with a null value in the new field.
+```
+ALERT TABLE Students ADD COLUMN firstYear: integer
+```
