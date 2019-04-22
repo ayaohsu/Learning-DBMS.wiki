@@ -71,4 +71,13 @@ CREATE TABLE DepartmentManager ( did         INTEGER,
                                  FOREIGN KEY (managerSSN  ) REFERENCES Employees)
 ```
 
-- Weak Entity Sets
+### View
+A view is a table whose rows are not explicitly stored in the database but are computed as needed from a view definition.
+Views are valuable in the context of security: we can define views that give a group of users access to just the information they are allowed to see. DBMS can give the users privilege to see the views but not the underlying tables.
+
+```
+CREATE VIEW A-Students (name, sid, course)
+       AS SELECT S.sname, S.sid, E.cid
+       FROM Students, S, Entrolled E
+       WHERE S.sid = E.studid AND E.grade = "A"
+```
