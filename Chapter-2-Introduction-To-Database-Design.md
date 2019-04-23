@@ -9,4 +9,10 @@
 - Attribute: is a property that describes the entity. All entities in a given entity set have the same attributes.
 - Relationship: is an association among more than one entities. For example, a `Works_In` relationship involves two entities: a employee entity works in a department entity. A set of similar relationships is called relationship set.
 
+### Constraints
+- Key constraints: Each department has at most one manager. Given a department entity, we can uniquely identifies a relationship in the `Manages` relationship set. 
+  - In diagram, it is represented by arrow from the entity set to the relationship set.
+- Participation constraints: Each department is required to have a manager. The participation of the entity set `Departments` in the relationship set `Manages` is said to be total. A participation that is not total is said to be partial (ex: `Employees` set in `Manages`: not every employee manages a department)
+  - In diagram, it is represented by thick line between the entity set and the relationship set.
+
 _How to draw the diagram in 3.8 case study: book, customer, order_
