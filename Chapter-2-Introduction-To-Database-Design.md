@@ -15,4 +15,15 @@
 - Participation constraints: Each department is required to have a manager. The participation of the entity set `Departments` in the relationship set `Manages` is said to be total. A participation that is not total is said to be partial (ex: `Employees` set in `Manages`: not every employee manages a department)
   - In diagram, it is represented by thick line between the entity set and the relationship set.
 
+### Weak entity
+A weak entity is an entity that cannot be uniquely identified by its attributes alone; therefore, it must use a foreign key in conjunction with its attributes to create a primary key. The foreign key is typically a primary key of an entity it is related to.
+
+For example, `Dependents` is a weak entity set. The employees can purchase insurance policies to cover their dependents. We don't care about the dependents really, only their insurance policies which relates to their employees.
+
+The following restrictions must hold:
+- The owner entity set and the weak entity set must participate in a one-to-many relationship set (one owner entity is associated with one or more weak entities)
+- The weak entity must have total participation in the identifying relationship sets.
+
+In diagram, it is represented by thick line encapsulating the relationship.
+
 _How to draw the diagram in 3.8 case study: book, customer, order_
