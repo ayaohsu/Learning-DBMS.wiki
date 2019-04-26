@@ -27,3 +27,5 @@ The following restrictions must hold:
 In diagram, it is represented by thick line encapsulating the relationship.
 
 _How to draw the diagram in 3.8 case study: book, customer, order_
+- This will be a `is_for` relationship for two entity sets: `Orders` and `Books`, whereas `Customer` is just an attribute of `Orders`
+- How can I represent this foreign key relationship?
