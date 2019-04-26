@@ -7,7 +7,7 @@
 ### ER Terminologies
 - Entity: an object in the real world that is distinguishable from other objects. A collection of such similar entities is called an entity set.
 - Attribute: is a property that describes the entity. All entities in a given entity set have the same attributes.
-- Relationship: is an association among more than one entities. For example, a `Works_In` relationship involves two entities: a employee entity works in a department entity. A set of similar relationships is called relationship set.
+- Relationship: is an association among more than one entities. For example, a `Works_In` relationship involves two entities: a employee entity works in a department entity. A set of similar relationships is called relationship set. A relationship is a set of  a set of tuples with one component for each related entity set. __A relationship is uniquely identified by the participating entities__.
 
 ### Constraints
 - __Key constraints__: Each department has at most one manager. Given a department entity, we can uniquely identifies a relationship in the `Manages` relationship set. 
