@@ -1,0 +1,1 @@
+Relational algebra is a mathematical query language associated with relational model. It defines operators which accept (one or two) relation instances as arguments and returns a relation instance as the result.
