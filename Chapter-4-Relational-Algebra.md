@@ -9,12 +9,11 @@ Project Operator (π): project specific columns
 ```
 π sname, rating (S1)
 ```
-Union Operator (∪): returns a relation instance containing tuples that occur in either relation instance
-Both of the operands need to be union-compatible:
+Union Operator (∪): returns a relation instance containing tuples that occur in either relation instance. Both of the operands need to be union-compatible:
   - same number of fields
   - corresponding fields have the same domain
 ```
 S1 U S2
 ```
-Intersection (∩)
-Difference (-)
+Intersection (∩)  
+Difference (-)  
