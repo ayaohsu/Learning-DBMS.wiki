@@ -17,3 +17,9 @@ S1 U S2
 ```
 Intersection (∩)  
 Difference (-)  
+Cross-Product (X): Each row of one relation instance is paired with each row of one relation instance. The schema of the result contains all the fields of first operand followed by all fields of the second.  
+If the two instances have the same field name, the corresponding two fields of R X S are unnamed, and can be referred to solely by the position.   
+Rename (p): unary operator to rename fields with a provided "rename list".
+```
+p( C(1 -> name1, 5-> name2), S1 X R1 )
+```
