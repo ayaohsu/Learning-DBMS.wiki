@@ -27,7 +27,7 @@ p( C(1 -> name1, 5-> name2), S1 X R1 )
 Intersection (∩)  
 Difference (-)  
 
-Join ([><]): can be defined as a cross-product followed by selections.  
+Join ([><]): can be defined as a cross-product followed by selections and projections.  
 ```
 R [><]c S  = σc(R X S)
 ```
