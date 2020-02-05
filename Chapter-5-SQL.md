@@ -14,5 +14,7 @@ _conceptual evaluation strategy_: a way to evaluate the query that is easy to un
 3. Delete all columns that do not appear in the select list.   
 4. If DISTINCT is specified, eliminate duplicate rows.  
 
+The result is a multiset of rows.  
+
 __Relationship to relation algebra__: SELECT clause is actually projection in relational database, and selection is put in WHERE clause. This is a historical accident unfortunately.  
 
