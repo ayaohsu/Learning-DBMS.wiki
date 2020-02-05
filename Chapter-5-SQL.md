@@ -18,3 +18,5 @@ The result is a __multiset__ of rows.
 
 __Relationship to relation algebra__: SELECT clause is actually projection in relational database, and selection is put in WHERE clause. This is a historical accident unfortunately.  
 
+__Range variable__: the variable following AS keyword. Ex: `FROM Sailors AS s`  
+The explicit use is considered a good practice to improve the readability.  
