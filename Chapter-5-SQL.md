@@ -11,4 +11,10 @@ WHERE qualification
 ```
 SELET clause, FROM clause, WHERE clause
 
-Track: Q11 
+SELECT clause is actually projection in relational database, and selection is put in WHERE clause. This is a historical accident unfortunately.  
+WHERE clause syntax: 
+```
+expression op expression
+```
+expression is either a column name, a constant, or an arithmetic or string   
+operators: { <, <=, =, <>, >=, > }  
