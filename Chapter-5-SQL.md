@@ -20,3 +20,5 @@ __Relationship to relation algebra__: SELECT clause is actually projection in re
 
 __Range variable__: the variable following AS keyword. Ex: `FROM Sailors AS s`  
 The explicit use is considered a good practice to improve the readability.  
+
+Pattern matching: LIKE. % stands for zero or more arbitrary characters and _ stands for exactly one arbitrary character.  
