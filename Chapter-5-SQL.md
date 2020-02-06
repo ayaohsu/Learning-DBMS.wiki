@@ -18,7 +18,26 @@ The result is a __multiset__ of rows.
 
 __Relationship to relation algebra__: SELECT clause is actually projection in relational database, and selection is put in WHERE clause. This is a historical accident unfortunately.  
 
-__Range variable__: the variable following AS keyword. Ex: `FROM Sailors AS s`  
+__Alias__: the variable following AS keyword. Ex: `FROM Sailors AS s`  
 The explicit use is considered a good practice to improve the readability.  
 
 Pattern matching: LIKE. % stands for zero or more arbitrary characters and _ stands for exactly one arbitrary character.  
+
+### Examples
+3 Relation instances
+Sailors (sid, sname, rating, age)
+Boats (bid, bname, color)
+Reserves (sid, bid, date)
+
+Find the names of sailors who have reserved both a red and a green boat.  
+```
+SELECT s.name
+FROM Sailors s, Boats b1, Reserves r1, Boats b2, Reserves r2
+WHERE s.sid = r1.sid AND r1.bid = b1.bid AND b1.color = "red"
+AND s.sid = r2.sid AND r2.bid = b2.bid AND b2.color = "green"
+```
+We can think of r1 and b1 as rows that prove that sailor has reserved a red boat, and r2 and b2 similarly proves that same sailor has reserved a green boat.
+
+Equivalent to:
+```
+```
