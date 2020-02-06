@@ -40,4 +40,12 @@ We can think of r1 and b1 as rows that prove that sailor has reserved a red boat
 
 Equivalent to:
 ```
+SELECT s.name
+FROM Sailors s, Boats b, Reserves r
+WHERE s.sid = r.sid AND r.bid = b.bid AND b.color = "red"
+INTERSECT
+SELECT s.name
+FROM Sailors s1, Boats b1, Reserves r1
+WHERE s1.sid = r1.sid AND r1.bid = b1.bid AND b1.color = "red"
+
 ```
