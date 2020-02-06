@@ -31,7 +31,7 @@ Nested Query: a query that has another query embedded within it; the embedded qu
 - Boats (bid, bname, color)  
 - Reserves (sid, bid, date)  
 
-Find the names of sailors who have reserved both a red and a green boat.  
+_Find the names of sailors who have reserved both a red and a green boat._  
 ```
 SELECT s.name
 FROM Sailors s, Boats b1, Reserves r1, Boats b2, Reserves r2
