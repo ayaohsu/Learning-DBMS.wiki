@@ -23,6 +23,8 @@ The explicit use is considered a good practice to improve the readability.
 
 Pattern matching: LIKE. % stands for zero or more arbitrary characters and _ stands for exactly one arbitrary character.  
 
+Nested Query: a query that has another query embedded within it; the embedded query is called a subquery. This is one of the most powerful features of SQL.  
+
 ### Examples
 3 Relation instances
 Sailors (sid, sname, rating, age)
@@ -49,3 +51,4 @@ FROM Sailors s1, Boats b1, Reserves r1
 WHERE s1.sid = r1.sid AND r1.bid = b1.bid AND b1.color = "red"
 
 ```
+
