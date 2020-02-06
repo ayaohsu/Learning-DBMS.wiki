@@ -26,10 +26,10 @@ Pattern matching: LIKE. % stands for zero or more arbitrary characters and _ sta
 Nested Query: a query that has another query embedded within it; the embedded query is called a subquery. This is one of the most powerful features of SQL.  
 
 ### Examples
-3 Relation instances
-Sailors (sid, sname, rating, age)
-Boats (bid, bname, color)
-Reserves (sid, bid, date)
+3 Relation instances:   
+- Sailors (sid, sname, rating, age)  
+- Boats (bid, bname, color)  
+- Reserves (sid, bid, date)  
 
 Find the names of sailors who have reserved both a red and a green boat.  
 ```
