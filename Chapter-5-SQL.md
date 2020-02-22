@@ -18,7 +18,7 @@ The result is a __multiset__ of rows.
 
 __Relationship to relation algebra__: SELECT clause is actually projection in relational database, and selection is put in WHERE clause. This is a historical accident unfortunately.  
 
-__Alias__: the variable following AS keyword. Ex: `FROM Sailors AS s`  
+__Alias__: the variable following AS keyword. Ex: `SELECT s.rating AS sailor_rating`  
 The explicit use is considered a good practice to improve the readability.  
 
 Pattern matching: LIKE. % stands for zero or more arbitrary characters and _ stands for exactly one arbitrary character.  
