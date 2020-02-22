@@ -88,6 +88,13 @@ FROM Sailors s
 -- illegal query!
 ```
 
+Conceptual Evaluation Strategy
+- Compute the cross-product of relation-list.  
+- Discard the resulting tuples if they fail qualification.  
+- Delete attributes that are not in target-list.  
+- Remaining tuples are partitioned into groups by the value of the attributes in the grouping-list.  
+- One answer is computed per group.  
+
 #### Examples
 _Count the number of different sailor names._  
 ```
