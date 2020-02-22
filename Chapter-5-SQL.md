@@ -69,8 +69,8 @@ WHERE s.rating > ANY (SELECT s2.rating
 This will compute all the sailor's IDs which has a larger rating than the lowest Horatio.  
 What if there is no Horatio? s.rating > ANY ... is defined to return false, and the query returns an empty set. 
 
-The operator + `ANY` returns true if any of the subquery values meets the condition.  
-The operator + `ALL` returns true of all subquery values meet the condition.  
+The `operator + ANY` returns true if any of the subquery values meets the condition.  
+The `operator + ALL` returns true of all subquery values meet the condition.  
 
 _Find the sailor with highest rating._
 ```
