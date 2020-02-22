@@ -22,11 +22,11 @@ __Alias__: the variable following AS keyword. Ex: `SELECT s.rating AS sailor_rat
 
 The explicit use of instance variables (`FROM sailors s`) is considered a good practice to improve the readability.  
 
-Pattern matching: LIKE. % stands for zero or more arbitrary characters and _ stands for exactly one arbitrary character.  
+__Pattern matching__: LIKE. % stands for zero or more arbitrary characters and _ stands for exactly one arbitrary character.  
 
-Nested Query: a query that has another query embedded within it; the embedded query is called a subquery. This is one of the most powerful features of SQL.  
+**Nested Query**: a query that has another query embedded within it; the embedded query is called a subquery. This is one of the most powerful features of SQL.  
 
-SET operators: 
+**SET operators**: 
 UNION, INTERSECT, AND EXCEPT (distinct rows existing in the left but not in the right)  
 
 ### Examples
