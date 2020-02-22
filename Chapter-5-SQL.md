@@ -4,9 +4,11 @@ SQL is a ISO standard, its latest version is SQL:2016.
 
 ### Basic SQL Query
 ```
-SELECT [DISTINCT] select-list
-FROM from-list
+SELECT [DISTINCT] target-list
+FROM relation-list
 WHERE qualification
+GROUP BY grouping-list
+HAVING group-qualification
 ```
 _conceptual evaluation strategy_: a way to evaluate the query that is easy to understand rather than efficient.  
 1. Compute the cross-product of the tables in the from-list.  
@@ -29,7 +31,7 @@ __Pattern matching__: LIKE. % stands for zero or more arbitrary characters and _
 **SET operators**: 
 UNION, INTERSECT, AND EXCEPT (distinct rows existing in the left but not in the right)  
 
-### Examples
+#### Examples
 3 Relation instances:   
 - Sailors (sid, sname, rating, age)  
 - Boats (bid, bname, color)  
@@ -75,4 +77,25 @@ _Find the sailor with highest rating._
 SELECT s.sid
 FROM Sailors s
 WHERE s.rating == ALL (SELECT s2.rating FROM Sailors s2)
+```
+
+### Aggregate Operators
+COUNT, SUM, AVG, MAX, MIN  
+If the SELECT clause uses an aggregate operation, then it must use only aggregate operations unless the query contains a GROUP BY clause. 
+```
+SELECT s.name, MAX(s.age)
+FROM Sailors s
+-- illegal query!
+```
+
+#### Examples
+_Count the number of different sailor names._  
+```
+SELECT COUNT(DISTINCT s.name) FROM Sailors s
+```
+_Find the age of the youngest sailor for each rating level._  
+```
+SELECT MIN(s.age)
+FROM Sailors s
+GROUP BY s.rating
 ```
