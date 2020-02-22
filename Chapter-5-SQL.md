@@ -52,3 +52,16 @@ WHERE s1.sid = r1.sid AND r1.bid = b1.bid AND b1.color = "red"
 
 ```
 
+_Find sailors whose rating is better than some sailor called Horatio._
+```
+SELECT s.sid
+FROM Sailors s
+WHERE s.rating > ANY (SELECT s2.rating
+                      FROM Sailors s2
+                      WHERE s2. name = "Horatio")
+```
+This will compute all the sailor's IDs which has a larger rating than the lowest Horatio.  
+What if there is no Horatio? s.rating > ANY ... is defined to return false, and the query returns an empty set. 
+
+The operator + `ANY` returns true if any of the subquery values meets the condition.  
+The operator + `ALL` returns true of all subquery values meet the condition.  
