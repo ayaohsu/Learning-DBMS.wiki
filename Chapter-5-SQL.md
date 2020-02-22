@@ -93,6 +93,7 @@ Conceptual Evaluation Strategy
 - Discard the resulting tuples if they fail qualification.  
 - Delete attributes that are not in target-list.  
 - Remaining tuples are partitioned into groups by the value of the attributes in the grouping-list.  
+- Apply HAVING clause to each group to determine if the group is dropped.
 - One answer is computed per group.  
 
 #### Examples
