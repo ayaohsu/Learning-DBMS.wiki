@@ -65,3 +65,10 @@ What if there is no Horatio? s.rating > ANY ... is defined to return false, and 
 
 The operator + `ANY` returns true if any of the subquery values meets the condition.  
 The operator + `ALL` returns true of all subquery values meet the condition.  
+
+_Find the sailor with highest rating._
+```
+SELECT s.sid
+FROM Sailors s
+WHERE s.rating == ALL (SELECT s2.rating FROM Sailors s2)
+```
