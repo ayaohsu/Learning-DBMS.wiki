@@ -28,6 +28,7 @@ __Pattern matching__: LIKE. % stands for zero or more arbitrary characters and _
 
 **SET operators**: 
 UNION, INTERSECT, AND EXCEPT (distinct rows existing in the left but not in the right)  
+The two relation instances need to have the same number of columns and compatible data types ("union compatible" in relational algebra)  
 
 #### Examples
 3 Relation instances:   
