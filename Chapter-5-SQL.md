@@ -7,8 +7,6 @@ SQL is a ISO standard, its latest version is SQL:2016.
 SELECT [DISTINCT] target-list
 FROM relation-list
 WHERE qualification
-GROUP BY grouping-list
-HAVING group-qualification
 ```
 _conceptual evaluation strategy_: a way to evaluate the query that is easy to understand rather than efficient.  
 1. Compute the cross-product of the tables in the from-list.  
