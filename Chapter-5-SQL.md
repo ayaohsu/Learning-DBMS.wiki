@@ -108,7 +108,7 @@ FROM Sailors s
 GROUP BY s.rating
 ```
 
-#### `NULL` keyword
+#### NULL keyword
 NULL is used for something unknown yet or inapplicable.  
 Ex: a rating is not given yet to a sailor, a spouse name is not applicable for a single man, etc.  
 The result of evaluating an unknown value is also unknown. Ex: `rating > 8` is unknown for sailors with rating unknown. Where clause eliminates rows that do not return true (i.e., which are false or NULL)
